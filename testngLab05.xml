@@ -2,10 +2,10 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true" name="C:/Users/Satya Prakash/IdeaProjects/ATBRestAssuredLearning">
+        <parameter name="browser" value="chrome"/>
         <classes>
-            <class name="org.example.Testng.Lab05">
-        </class>
-
+            <class name="org.example.Testng.Lab08">
+            </class>
         </classes>
     </test>
 </suite>
